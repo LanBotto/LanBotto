@@ -1,4 +1,6 @@
-## Hi there 👋
+Me llamo Lan, estudio cosas, programo cosas
+
+https://lanbotto.neocities.org/
 
 <!--
 **LanBotto/LanBotto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
